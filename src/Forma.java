@@ -1,4 +1,4 @@
-public class Forma {
+public abstract class Forma {
     private double base;
     private double altezza;
 
@@ -23,7 +23,5 @@ public class Forma {
         this.altezza = altezza;
     }
 
-    public void calcolaArea(){
-        System.out.println("L'area della forma è: " + getBase()*getAltezza());
-    }
+    public abstract void calcolaArea();
 }
